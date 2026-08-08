@@ -1,6 +1,6 @@
 import streamlit as st
 
-from utils.theme import apply_theme
+
 from utils.dataset_state import ensure_dataset_state
 
 st.set_page_config(
@@ -10,7 +10,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-apply_theme()
+
 ensure_dataset_state()
 
 st.title("🧠 Chronic Kidney Disease Prediction System")
