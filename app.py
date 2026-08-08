@@ -1,7 +1,7 @@
 import streamlit as st
 
 
-from utils.dataset_state import ensure_dataset_state
+
 
 st.set_page_config(
     page_title="CKD Prediction System",
@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 
-ensure_dataset_state()
+
 
 st.title("🧠 Chronic Kidney Disease Prediction System")
 st.markdown("A professional, end-to-end Streamlit application for uploading CKD datasets, preprocessing data, training ML models, and predicting kidney disease risk.")
