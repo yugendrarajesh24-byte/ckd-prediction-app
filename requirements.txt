@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+scipy
+openpyxl
+liac-arff
+joblib
+reportlab
+py
